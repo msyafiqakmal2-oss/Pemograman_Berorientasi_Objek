@@ -41,3 +41,34 @@ Di dalam repositori ini, kamu akan menemukan implementasi dari konsep-konsep int
 │   ├── Tugas-1/
 │   └── Tugas-2/
 └── Proyek-Akhir/           # Source code untuk Project Akhir / UAS
+
+---
+
+## 📝 Daftar Tugas & Praktikum Mingguan
+
+Berikut adalah rincian materi dan tugas yang dikerjakan pada setiap pertemuan, sesuai dengan struktur folder di repositori ini:
+
+### 📁 [Pertemuan_2](Pertemuan_2/) - Pengenalan Class & Object
+* **Topik:** Membuat class pertama, instansiasi objek, dan penggunaan atribut dasar.
+* **Tugas/Praktikum:** Membuat sistem *blueprint* sederhana (misal: Class `Mahasiswa` atau `Mobil`) lengkap dengan method cetak data.
+* *Catatan:* Folder ini menyertakan konfigurasi `venv` (Virtual Environment).
+
+### 📁 [Pertemuan_3](Pertemuan_3/) - Method & Constructor
+* **Topik:** Implementasi constructor (`__init__` pada Python) untuk inisialisasi objek dan manipulasi data lewat method.
+* **Tugas/Praktikum:** Membuat simulasi akun bank sederhana dengan fitur simpan dan tarik tunai.
+
+### 📁 [Pertemuan_4](Pertemuan_4/) - Enkapsulasi (Encapsulation)
+* **Topik:** Menyembunyikan data menggunakan *private/protected attributes* serta membuat fungsi *getter* dan *setter*.
+* **Tugas/Praktikum:** Membatasi akses langsung pada variabel sensitif (seperti password atau saldo) agar tidak bisa diubah sembarangan dari luar class.
+
+### 📁 [Pertemuan_5](Pertemuan_5/) - Pewarisan (Inheritance)
+* **Topik:** Menurunkan sifat dan perilaku dari *Parent Class* ke *Child Class* untuk efisiensi kode.
+* **Tugas/Praktikum:** Membuat sistem hierarki kendaraan (Parent: `Kendaraan`, Child: `Mobil` dan `SepedaMotor`).
+
+### 📁 [Pertemuan_6](Pertemuan_6/) - Polimorfisme (Polymorphism)
+* **Topik:** Menggunakan method dengan nama yang sama namun memiliki perilaku yang berbeda (*Method Overriding*).
+* **Tugas/Praktikum:** Membuat sistem perhitungan luas/keliling untuk berbagai bentuk geometri (Lingkaran, Persegi, Segitiga) menggunakan satu fungsi pemicu yang sama.
+
+### 📁 [Pertemuan_7](Pertemuan_7/) - Abstraksi (Abstraction)
+* **Topik:** Membuat *Abstract Class* dan *Abstract Method* sebagai kerangka kerja wajib bagi class turunan.
+* **Tugas/Praktikum:** Implementasi sistem pembayaran (Metode: `TransferBank`, `E-Wallet`) yang wajib mengimplementasikan method `proses_pembayaran()`.
